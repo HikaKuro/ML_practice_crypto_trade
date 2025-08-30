@@ -1,0 +1,14 @@
+# venv / caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# data / artifacts
+*.csv
+*.parquet
+logs/
